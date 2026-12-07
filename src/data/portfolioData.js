@@ -304,7 +304,7 @@ export const projects = [
   ],
 
   github:
-    "YOUR_APIHARBOUR_GITHUB_REPOSITORY_URL",
+    "https://github.com/Ayansh252yadav/ApiHarbour",
 
   liveDemo: "#",
 
