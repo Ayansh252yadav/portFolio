@@ -244,7 +244,80 @@ export const skillCategories = [
 // PROJECTS
 // ============================================================
 
+
+
+
 export const projects = [
+
+  {
+  id: "apiharbour",
+
+  title: "ApiHarbour",
+
+  featured: true,
+
+  tagline: "API Management & Smart Gateway Platform",
+
+  shortDescription:
+    "A microservices-based API management platform featuring dynamic gateway routing, centralized API configuration, Kafka-based communication, and Redis-powered idempotency handling.",
+
+  description:
+    "ApiHarbour is a backend-focused API management platform built using Java and Spring Boot. It consists of three independent services: API Management Service, Smart Gateway Service, and Analytics Service. The platform manages API configurations, dynamically loads gateway routes, uses Kafka for asynchronous communication, and Redis for idempotency handling.",
+
+  problemStatement:
+    "Managing multiple APIs through independent services requires centralized configuration, consistent routing, reliable communication, and protection against duplicate request processing. ApiHarbour explores these challenges through a distributed API management and gateway architecture.",
+
+  architecture:
+    "The platform follows a microservices architecture consisting of three services. API Management Service handles API configuration and management, Smart Gateway Service manages incoming requests and dynamic routing, and Analytics Service handles analytics-related processing. Kafka enables asynchronous communication between services, while Redis supports idempotency handling.",
+
+  techStack: [
+    "Java",
+    "Spring Boot",
+    "Spring Cloud Gateway",
+    "Spring Security",
+    "Spring Data JPA",
+    "MySQL",
+    "Redis",
+    "Apache Kafka",
+    "REST API",
+    "Microservices",
+  ],
+
+  features: [
+    "Three independent backend services",
+    "Centralized API management and configuration",
+    "Dynamic gateway route configuration",
+    "Smart Gateway Service for request routing",
+    "Kafka-based asynchronous communication",
+    "Redis-based idempotency handling",
+    "REST API integration between services",
+    "Analytics Service for analytics-related processing",
+  ],
+
+  engineeringDecisions: [
+    "Separated API management, gateway routing, and analytics responsibilities into independent services.",
+    "Used Spring Cloud Gateway to handle incoming API requests and routing.",
+    "Used Kafka for asynchronous communication and configuration-related event processing.",
+    "Integrated Redis to support idempotency and prevent duplicate request processing.",
+    "Designed service communication using REST APIs and event-driven messaging.",
+    "Kept service responsibilities separated to improve maintainability and scalability.",
+  ],
+
+  github:
+    "YOUR_APIHARBOUR_GITHUB_REPOSITORY_URL",
+
+  liveDemo: "#",
+
+  metrics: {
+    type: "Microservices-Based API Management Platform",
+    services: "API Management · Smart Gateway · Analytics",
+    backend: "Java / Spring Boot",
+    gateway: "Spring Cloud Gateway",
+    messaging: "Apache Kafka",
+    caching: "Redis",
+    database: "MySQL",
+  },
+},
   {
     id: "profilehub",
 
@@ -311,6 +384,9 @@ export const projects = [
       database: "MySQL",
     },
   },
+
+
+  
 
   // ==========================================================
   // COMMITCRAFT HUB
