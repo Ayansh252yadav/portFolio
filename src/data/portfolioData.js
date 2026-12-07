@@ -26,7 +26,7 @@ export const personalInfo = {
 
   leetcode: "https://leetcode.com/u/Ayansh252yadav/",
 
-  resumePath: "https://drive.google.com/file/d/10seyrWKqbrgX-QqyTCZ59fYyMdtyxIad/view?usp=drive_link",
+  resumePath: "https://drive.google.com/file/d/1ZsC15IeCYN-KQSerBFlMuHdQErLU_ryk/view?usp=drive_link",
 };
 
 
